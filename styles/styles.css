@@ -1,0 +1,77 @@
+:root {
+  --bgTitle: #f26e6c;
+  --topPos: 100px;
+  --leftPos: 55px;
+  --canvasVis: 0.95;
+  --cardWidth: 1060px;
+  --cardHeight: 750px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1em 0 0;
+  background-color: var(--bgTitle);
+}
+
+nav a {
+  color: #222;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.box {
+  width: 100px;
+  max-width: 150px;
+}
+
+.canvas{
+  width: var(--cardWidth);
+  height: var(--cardHeight);
+  position: absolute;
+  top: var(--topPos);
+  left: var(--leftPos);
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+}
+
+.photo{
+  width: var(--cardWidth);
+  height: var(--cardHeight);
+  margin-left:auto;
+  margin-right:auto;
+  opacity: var(--canvasVis);
+  position: absolute;
+  top: var(--topPos);
+  left: var(--leftPos);
+}
+
+.upperframe{
+  width: var(--cardWidth);
+  height: var(--cardHeight);
+  /*width: min(100%, 250px);
+  max-width: 100%;*/
+  height:auto;
+  margin-left:auto;
+  margin-right:auto;
+  position: absolute;
+  top: var(--topPos);
+  left: var(--leftPos);
+}
