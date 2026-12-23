@@ -66,6 +66,7 @@ img{
 .upperframe{
   width: var(--cardWidth);
   height: var(--cardHeight);
+  display: none;
   /*width: min(100%, 250px);
   max-width: 100%;*/
   height:auto;
@@ -74,4 +75,15 @@ img{
   position: absolute;
   top: var(--topPos);
   left: var(--leftPos);
+}
+
+.upperframe {
+    opacity: 0;
+    display: none;
+    transition: opacity 0.4s ease-in-out;
+}
+
+.upperframe.active {
+    display: block;
+    opacity: 1;
 }

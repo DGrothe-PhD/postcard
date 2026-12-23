@@ -9,6 +9,13 @@
   <body>
    <header>
     <h1 id="title">Postcard view</h1>
+    Select Frame:&nbsp;
+    <nav><input type="radio" id="green" name="frame">
+    <label for="green">Green</label>
+    <input type="radio" id="raspberry" name="frame">
+    <label for="raspberry">Raspberry</label>
+    <input type="radio" id="grey" name="frame">
+    <label for="grey">Grey</label></nav>
     <nav>
     <a href="https://github.com/DGrothe-PhD/postcard">GitHub</a>
     </nav>
@@ -17,8 +24,10 @@
   <div class="box">
   <img class="canvas" src="./assets/canvas_greycardboard.webp" alt="Canvas"/>
   <img class="photo" src="./assets/example2.webp" alt="Your photo here"/>
-  <img class="upperframe" src="./assets/greenframe.webp" alt="Frame 1"/>
-  <img class="upperframe" src="./assets/lightraspberryframe.webp" alt="Frame 2"/>
+  <img id="greenFrame" class="upperframe" src="./assets/greenframe.webp" alt="Frame 1"/>
+  <img id="raspberryFrame" class="upperframe" src="./assets/lightraspberryframe.webp" alt="Frame 2"/>
+  <img id="greyFrame" class="upperframe" src="./assets/greyframe.webp" alt="Frame 3"/>
   </div>
+  <script src="./imageselector.js"></script>
   </body>
 </html>
