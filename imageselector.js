@@ -1,5 +1,7 @@
 const radios = document.querySelectorAll('input[name="frame"]');
+const canvasOptions = document.querySelectorAll('input[name="canvas"]');
 const frames = document.querySelectorAll('.upperframe');
+const canvasList = document.querySelectorAll('.canvas');
 
 function switchFrame() {
     frames.forEach(frame => {
@@ -26,6 +28,30 @@ radios.forEach(radio => {
 });
 
 switchFrame();
+
+/*function switchCanvas() {
+    canvasList.forEach(c => {
+        c.classList.remove('active');
+        c.style.display = 'none';
+    });
+
+    const selected = document.querySelector('input[name="canvas"]:checked');
+
+    if (selected) {
+        const canvas = document.getElementById(selected.id + 'Canvas');
+
+        canvas.style.display = 'block';
+
+        // Fade-Effekt ermöglichen
+        requestAnimationFrame(() => {
+            canvas.classList.add('active');
+        });
+    }
+}*/
+
+/*canvasOptions.forEach(radio => {
+    radio.addEventListener('change', switchCanvas);
+});*/
 
 function changePhoto(i, a) {
   if(document.getElementById(`photo{i}`)){
