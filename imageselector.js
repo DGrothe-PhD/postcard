@@ -3,6 +3,20 @@ const canvasOptions = document.querySelectorAll('input[name="canvas"]');
 const frames = document.querySelectorAll('.upperframe');
 const canvasList = document.querySelectorAll('.canvas');
 
+let photoHeight = document.getElementById('photo1')?.height;
+
+function adaptHeights(){
+    photoHeight = document.getElementById('photo1')?.height;
+    boundary= 0;
+    frames.forEach(frame => {
+        frame.height = photoHeight + boundary;
+    });
+    canvasList.forEach(c => {
+        c.height = photoHeight + boundary;
+    });
+}
+// to do add fixed height function and make toggle switch work
+
 function switchFrame() {
     frames.forEach(frame => {
         frame.classList.remove('active');
