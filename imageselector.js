@@ -26,3 +26,9 @@ radios.forEach(radio => {
 });
 
 switchFrame();
+
+function changePhoto(i, a) {
+  if(document.getElementById(`photo{i}`)){
+    document.getElementById(`photo{i}`).src=a;
+  }
+}
